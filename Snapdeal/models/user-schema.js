@@ -7,6 +7,6 @@ const userSchema = Schema({
   role: { type: String, default: "user", enum: ["user", "seller", "admin"] },
 });
 
-const UserSchema = model("user", userSchema);
+const UserSchema = model("users", userSchema);
 
-export default userSchema;
+export default UserSchema;
