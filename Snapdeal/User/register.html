@@ -115,29 +115,37 @@
     </style>
   </head>
   <body>
-    <div class="container">
-      <h2 class="logo">Register</h2>
+  <div class="container">
+    <h2 class="logo">Register</h2>
 
-      <form>
-        <input type="name" placeholder="Your Name" />
-        <select id="role">
-          <option value="" disabled selected>Role</option>
-          <option value="seller">Seller</option>
-          <option value="User">User</option>
-        </select>
-        <input type="email" placeholder="Email" />
-        <input type="password" placeholder="Create Password" />
-        <input type="password" placeholder="Confirm Password" />
-        <button type="submit">Register</button>
-        <label for="t&c"
-          >By registering,you agree <a href="#">terms and conditions </a>
-        </label>
-      </form>
+    <form id="registerForm">
+      <input type="text" id="name" placeholder="Your Name" required />
 
-      <p class="signup">
-        Already have an account?
-        <a href="#"><b>Login</b></a>
-      </p>
-    </div>
-  </body>
+      <select id="role" required>
+        <option value="" disabled selected>Role</option>
+        <option value="seller">Seller</option>
+        <option value="user">User</option>
+      </select>
+
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="password" id="password" placeholder="Create Password" required />
+      <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+
+      <button type="submit">Register</button>
+
+      <p id="message" style="margin-top: 15px; font-size: 16px"></p>
+
+      <label>
+        By registering, you agree <a href="#">terms and conditions</a>
+      </label>
+    </form>
+
+    <p class="signup">
+      Already have an account?
+      <a href="login.html"><b>Login</b></a>
+    </p>
+  </div>
+
+  <script src="register.js"></script>
+</body>
 </html>
